@@ -1,20 +1,24 @@
 # BloodLine
-This repository contains the code for my bachelor's degree project, which was developed as part of the "Languages and Technologies for the Web" exam within the Computer Science &amp; Control Engineering course at Sapienza University. The project was a collaborative effort with my colleague Luca Vitaterna.
 
-# Technologies Used
-The project is built using the following technologies:
+A web platform that connects **blood donors** and **donation centers**. I developed it with Luca Vitaterna for the **Languages and Technologies for the Web** course (Computer Science and Engineering, Sapienza University of Rome, 2023).
 
-HTML: Used for creating the structure and content of web pages.
+## Features
+- Sign-up and login for donors and for donation centers.
+- Donor and center profile pages.
+- Information pages on donation requirements, and an FAQ section.
 
-CSS: Used for styling the web pages and ensuring a visually appealing user interface.
+## Tech
+| Layer | Technologies |
+|---|---|
+| Front end | HTML, CSS, Bootstrap, JavaScript, jQuery, AJAX |
+| Back end | PHP |
+| Database | PostgreSQL |
 
-JavaScript: Utilized for implementing client-side functionality and enhancing user interactivity.
-
-PHP: Used for server-side scripting and interacting with databases.
-
-Bootstrap: A popular front-end framework for designing responsive and mobile-first web pages.
-
-AJAX: Implemented for making asynchronous requests to the server and dynamically updating the content without page refresh.
-
-SQL (PostgreSQL): Utilized to create and manage the database for storing application data.
-
+## Structure
+| Folder | Content |
+|---|---|
+| `home.php`, `index.js`, `style.css` | Home page and global scripts and styles |
+| `signup/`, `moduli/` | Registration and forms |
+| `profilo donatore/`, `profilo strutture/` | Donor and center profiles |
+| `info/`, `requisiti/`, `faq/` | Information pages |
+| `assets/`, `immagini/` | Images and static files |
